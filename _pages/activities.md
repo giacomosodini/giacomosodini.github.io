@@ -47,6 +47,7 @@ map: true
 
 ### Contributed Talks
 
+- **[10.2026](https://appliedmath.univie.ac.at/public/ACVD/events/6/home/)** - _Austrian Calculus of Variations day_ - JKU, Linz
 - **[01.2026](https://sites.google.com/view/dolomitesws26)** - _Dolomites Winter School_ - Folgarida
 - **[10.2025](https://appliedmath.univie.ac.at/public/ACVD/events/5/home/)** - _Austrian Calculus of Variations day_ - University of Graz, Graz
 - **[01.2025](https://sites.google.com/view/dolomitesws25)** - _Dolomites Winter School_ - Folgarida
