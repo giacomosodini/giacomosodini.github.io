@@ -22,4 +22,5 @@ Discrete and Continuous Dynamical Systems; Annali della Scuola Normale Superiore
 
 ### Thesis Supervision
 
+- Giuseppe Bruno (Master thesis, University of Pavia, co-supervised with Carlo Orrieri, ongoing)
 - Lea Laimer, _Weak topologies and the James space_ (Bachelor thesis, University of Vienna)

@@ -11,6 +11,7 @@ map: true
 
 ### Invited Seminars
 
+- **[11.2026](https://www.tuwien.at/en/mg/vador/events/news/akor-seminar-unbalanced-optimal-transport-from-relaxation-to-the-superposition-principle)** - VADOR group, Institute of Analysis and Scientific Computing, TU Vienna, Vienna
 - **[06.2026](https://www.mimuw.edu.pl/~ichlebicka/acv.html)** - Faculty of Mathematics, Informatics and Mechanics, University of Warsaw, Warsaw
 - **[03.2026](https://www.mate.polimi.it/eventi/?id=2678&sezione_di_ricerca=&stringa=sodini&submit=Submit#single)** - Department of Mathematics, Politecnico di Milano, Milano
 - **[11.2025](https://www.matematica.unina.it/?ajde_events=dott-giacomo-sodini-universita-di-vienna-sobolev-functions-in-spaces-of-probability-measures-and-applications)** - Department of Mathematics, University of Naples Federico II, Naples
